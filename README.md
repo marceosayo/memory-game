@@ -46,7 +46,7 @@ git clone https://github.com/marceosayo/memory-game.git
 Navigate into the project folder:
 
 ```bash
-cd memory-game
+cd pokemon-flashcard-game
 ```
 
 Install dependencies:
