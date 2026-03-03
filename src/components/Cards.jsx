@@ -39,10 +39,10 @@ export default function Cards() {
 
   //sounds
   const sounds = useRef({
-    flip: new Audio("/flip.mp3"),
-    lose: new Audio("/lose.mp3"),
-    match: new Audio("/match.mp3"),
-    shuffle: new Audio("/shuffle.mp3"),
+    flip: new Audio(`${import.meta.env.BASE_URL}flip.mp3`),
+    lose: new Audio(`${import.meta.env.BASE_URL}lose.mp3`),
+    match: new Audio(`${import.meta.env.BASE_URL}match.mp3`),
+    shuffle: new Audio(`${import.meta.env.BASE_URL}shuffle.mp3`),
   });
 
   const playSound = (name) => {
