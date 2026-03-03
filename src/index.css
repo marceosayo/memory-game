@@ -1,0 +1,215 @@
+@font-face {
+  font-family: "Pokemon Classic";
+  src: url("./assets/fonts/Pokemon-Classic.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "POKPIX3";
+  src: url("./assets/fonts/POKPIX3.TTF") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+.dark-mode {
+  background: black;
+  color: white;
+  border-color: white;
+}
+
+body {
+  font-family: "Pokemon Classic", sans-serif;
+  margin: 0;
+}
+
+.header {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  height: 3rem;
+  background: rgb(232, 236, 241);
+  box-shadow: 0px 3px 10px rgba(0, 0, 0, 0.15);
+}
+
+.logo {
+  color: rgb(0, 0, 0);
+  font-size: 20px;
+  -webkit-font-smoothing: antialiased;
+  cursor: default;
+  user-select: none;
+}
+
+.logo:hover {
+  color: rgba(0, 0, 0, 0.55);
+}
+
+.reset-btn {
+  font-size: 2.4rem;
+  background: none;
+  padding: 0;
+  margin-left: 1.5rem;
+  margin-bottom: 2px;
+  outline: none;
+  border: none;
+  cursor: pointer;
+  user-select: none;
+  transition: transform 0.8s ease-in;
+}
+
+.settings-btn {
+  font-size: 2rem;
+  background: none;
+  padding: 0;
+  margin-right: 1.5rem;
+  outline: none;
+  border: none;
+  cursor: pointer;
+  user-select: none;
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.reset-btn:hover {
+  color: rgb(108, 116, 121);
+  animation: spin 0.8s linear infinite;
+}
+
+.reset-btn:active {
+  color: rgb(161, 170, 182);
+}
+
+.settings-window {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: black;
+  background: rgb(232, 236, 241);
+  border-bottom-left-radius: 12px;
+  border-bottom-right-radius: 12px;
+  box-shadow: 0px 3px 10px rgba(0, 0, 0, 0.15);
+  padding-bottom: 8px;
+  cursor: default;
+  user-select: none;
+}
+
+.settings-window-item {
+  display: flex;
+  flex-direction: row;
+}
+.settings-window-item:hover,
+a:hover {
+  color: rgba(0, 0, 0, 0.6);
+}
+
+.settings-window-item-btn {
+  font-size: 2rem;
+  outline: none;
+  background: none;
+  border: none;
+}
+
+a,
+a:visited {
+  display: flex;
+  color: black;
+  text-decoration: none;
+}
+
+.strikes {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 2rem;
+  user-select: none;
+}
+
+.cards {
+  font-family: "POKPIX3", sans-serif;
+  font-size: 3.5rem;
+  color: black;
+  display: grid;
+  justify-content: center;
+  /* grid-template-columns: repeat(4, 3em); */
+  gap: 1rem;
+  margin: auto;
+  margin-top: 2rem;
+  user-select: none;
+}
+
+.card {
+  border: 2px solid rgba(0, 0, 0, 0.25);
+  border-radius: 12px;
+  text-align: center;
+  background: white;
+  margin: auto;
+  padding: 4rem 1rem 3rem 1rem;
+  width: 6rem;
+  box-shadow: 0px 3px 8px rgba(0, 0, 0, 0.25);
+  cursor: pointer;
+}
+
+.game-over {
+  color: white;
+  background: rgb(229, 191, 191);
+  border: 2px solid rgba(0, 0, 0, 0.25);
+  border-radius: 12px;
+  text-align: center;
+  margin: auto;
+  padding: 4rem 1rem 3rem 1rem;
+  width: 6rem;
+  box-shadow: 0px 3px 8px rgba(0, 0, 0, 0.25);
+  cursor: default;
+}
+
+.difficulties {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8%;
+  margin: 4rem;
+  margin-bottom: auto;
+  padding-bottom: 4rem;
+}
+
+.difficulties button {
+  font-size: 1.1rem;
+  font-family: "Pokemon Classic", sans-serif;
+  padding: 12px;
+  outline: none;
+  border: none;
+  border-radius: 12px;
+  background: rgb(232, 236, 241);
+  box-shadow: 0px 3px 8px rgba(0, 0, 0, 0.215);
+  cursor: pointer;
+}
+
+.easy-btn:hover,
+.normal-btn:hover,
+.hard-btn:hover {
+  background: rgb(210, 214, 220);
+}
+
+.easy-btn:active,
+.normal-btn:active,
+.hard-btn:active {
+  box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.2);
+  background: rgb(189, 193, 199);
+}
+
+.active {
+  background: rgb(146, 181, 225);
+}
+
+.inactive {
+  opacity: 30%;
+}
